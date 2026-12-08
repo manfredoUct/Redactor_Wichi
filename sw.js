@@ -1,4 +1,4 @@
-const CACHE_NAME = 'redactor-wichi-v1';
+const CACHE_NAME = 'redactor-wichi-v2';
 
 // Lista exacta de archivos que se guardarán para funcionar sin internet
 const ARCHIVOS_CACHE = [
