@@ -1,0 +1,24 @@
+{
+  "name": "Redactor Lengua Wichi - EBI Chaco",
+  "short_name": "Redactor Wichi",
+  "description": "Teclado y banco de frases offline en Lengua Wichi (Variante Chaco-Formosa).",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f4",
+  "theme_color": "#2e5a44",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icons/W.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

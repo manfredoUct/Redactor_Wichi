@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redactor Wichi - EBI Chaco</title>
+  
+  <!-- Configuración PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2e5a44">
+  <link rel="apple-touch-icon" href="assets/icons/W.png">
+  <!-- Enlace a la hoja de estilos -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+</head>
+<body>
+
+  <main class="contenedor">
+    <header>
+      <h1>Redactor Lengua Wichi</h1>
+      <span class="badge">Chaco - Formosa</span>
+    </header>
+
+    <!-- Teclado de dígrafos y caracteres -->
+    <section class="teclado-grid" aria-label="Caracteres especiales Wichi">
+      <button type="button" class="tecla" data-char="a">a</button>
+      <button type="button" class="tecla" data-char="ch">ch</button>
+      <button type="button" class="tecla" data-char="e">e</button>
+      <button type="button" class="tecla" data-char="fw">fw</button>
+      <button type="button" class="tecla" data-char="h">h</button>
+      <button type="button" class="tecla" data-char="j">j</button>
+      <button type="button" class="tecla" data-char="k">k</button>
+      <button type="button" class="tecla" data-char="'">'</button>
+      <button type="button" class="tecla" data-char="l">l</button>
+      <button type="button" class="tecla" data-char="m">m</button>
+      <button type="button" class="tecla" data-char="n">n</button>
+      <button type="button" class="tecla" data-char="o">o</button>
+      <button type="button" class="tecla" data-char="p">p</button>
+      <button type="button" class="tecla" data-char="s">s</button>
+      <button type="button" class="tecla" data-char="t">t</button>
+      <button type="button" class="tecla" data-char="u'">u'</button>
+      <button type="button" class="tecla" data-char="w">w</button>
+      <button type="button" class="tecla" data-char="y">y</button>
+      <button type="button" class="tecla" data-char="i">i</button>
+      <button type="button" class="tecla" data-char="ñ">ñ</button>
+      
+    </section>
+
+    <!-- Área de redacción -->
+    <textarea id="editor" placeholder="Escribe aquí en Lengua Wichi (ej. Hay'ojh, Sinojh, Tolhomtes...)"></textarea>
+
+    <!-- Botones de acción -->
+    <div class="acciones">
+      <button type="button" id="btnCopiar" class="btn btn-copiar">📋 Copiar Texto</button>
+      <button type="button" id="btnGuardar" class="btn btn-guardar">💾 Guardar en Banco</button>
+      <button type="button" id="btnLimpiar" class="btn btn-limpiar">🗑️ Limpiar</button>
+    </div>
+
+    <div class="estado" id="mensajeEstado" role="status"></div>
+
+    <!-- Banco de frases offline -->
+    <section class="historial">
+      <h2>📌 Mis Frases y Vocabulario Guardado (Offline)</h2>
+      <div id="listaGuardados"></div>
+    </section>
+  </main>
+
+  <!-- Enlace a la lógica JavaScript -->
+  <script src="js/app.js"></script>
+</body>
+</html>

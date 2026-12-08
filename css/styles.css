@@ -1,0 +1,150 @@
+:root {
+  --primario: #2e5a44;
+  --secundario: #d97706;
+  --fondo: #f4f6f4;
+  --tarjeta: #ffffff;
+  --texto: #1f2937;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--fondo);
+  color: var(--texto);
+  margin: 0;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 650px;
+  background: var(--tarjeta);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+header {
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 10px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 { font-size: 1.25rem; color: var(--primario); margin: 0; }
+
+.badge {
+  background: #e6f0ec;
+  color: var(--primario);
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+.teclado-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(52px, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.tecla {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: var(--primario);
+  font-size: 1.1rem;
+  font-weight: bold;
+  padding: 10px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.tecla:hover { background: var(--primario); color: white; }
+.tecla:active { transform: scale(0.95); }
+
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 12px;
+  font-size: 1.15rem;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  resize: vertical;
+  outline: none;
+}
+
+textarea:focus { border-color: var(--primario); }
+
+.acciones {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.btn-copiar { background: var(--primario); color: white; }
+.btn-guardar { background: var(--secundario); color: white; }
+.btn-limpiar { background: #e5e7eb; color: #374151; flex: 0.4; }
+.btn:hover { opacity: 0.9; }
+
+.estado {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--primario);
+  height: 20px;
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.historial {
+  margin-top: 24px;
+  border-top: 2px solid #e5e7eb;
+  padding-top: 14px;
+}
+
+.historial h2 { font-size: 1rem; margin: 0 0 10px 0; color: #4b5563; }
+
+.item-guardado {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.item-texto { font-size: 0.95rem; word-break: break-word; }
+
+.item-btns button {
+  padding: 5px 8px;
+  font-size: 0.8rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.mini-copiar { background: #d1fae5; color: #065f46; }
+.mini-borrar { background: #fee2e2; color: #991b1b; }
