@@ -44,4 +44,4 @@ self.addEventListener('fetch', (evento) => {
       return respuestaCache || fetch(evento.request);
     })
   );
-});WW
+});
