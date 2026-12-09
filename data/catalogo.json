@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "variante_dialectal": "Misión Nueva Pompeya (Chaco-Formosa)",
+  "paquetes": [
+    {
+      "id": "fauna-chaco",
+      "titulo": "Tolhomtes wet tohanyajh toj ihi tañhi",
+      "subtitulo": "Fauna del Monte Chaqueño",
+      "nivel": "Primaria - Primer Ciclo",
+      "archivo": "data/fauna-chaco.json"
+    },
+    {
+      "id": "guardia-salud",
+      "titulo": "La Entrevista Inicial en la Guardia",
+      "subtitulo": "Vocabulario y preguntas clínicas",
+      "nivel": "Superior - Enfermería EBI",
+      "archivo": "data/guardia-salud.json"
+    }
+  ]
+}

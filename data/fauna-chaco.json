@@ -1,0 +1,32 @@
+{
+  "paquete_id": "fauna-chaco",
+  "titulo": "Fauna del Monte Chaqueño",
+  "fichas": [
+    {
+      "id": "ficha-01",
+      "wichi": "Hay'ojh",
+      "castellano": "Yaguareté",
+      "categoria": "Animales del monte",
+      "nota_cultural": "Felino mayor del Gran Chaco, protagonista de relatos tradicionales.",
+      "actividad": {
+        "tipo": "completar",
+        "consigna": "Completa el nombre en Lengua Wichi usando el teclado:",
+        "pista": "Hay'o__",
+        "respuesta_correcta": "Hay'ojh"
+      }
+    },
+    {
+      "id": "ficha-02",
+      "wichi": "Sinojh",
+      "castellano": "Perro",
+      "categoria": "Animales domésticos",
+      "nota_cultural": "Compañero habitual en las comunidades y salidas al monte.",
+      "actividad": {
+        "tipo": "traduccion",
+        "consigna": "Escribe en Lengua Wichi cómo se dice 'Perro':",
+        "pista": "Empieza con S y termina en jh",
+        "respuesta_correcta": "Sinojh"
+      }
+    }
+  ]
+}
