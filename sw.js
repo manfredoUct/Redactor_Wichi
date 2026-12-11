@@ -2,7 +2,7 @@
 
 // Lista exacta de archivos que se guardarán para funcionar sin internet
 
-const CACHE_NAME = 'redactor-wichi-v5';
+const CACHE_NAME = 'redactor-wichi-v6';
 
 const ARCHIVOS_CACHE = [
   './',

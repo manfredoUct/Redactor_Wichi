@@ -1,0 +1,85 @@
+{
+  "paquete_id": "guardia-salud",
+  "titulo": "La Entrevista Inicial en la Guardia (Enfermería EBI)",
+  "variante_dialectal": "Misión Nueva Pompeya - Chaco",
+  "fichas": [
+    {
+      "id": "guardia-01",
+      "wichi": "[Inathajh/ Is toj lhomkana, omchifwi]",
+      "castellano": "Buen día / Bienvenido, pase por favor",
+      "categoria": "Recepción y vínculo intercultural",
+      "nota_cultural": "Iniciar la atención saludando en Lengua Wichi reduce la ansiedad del paciente y su familia al ingresar a la guardia hospitalaria.",
+      "actividad": {
+        "tipo": "traduccion",
+        "consigna": "Escribe en Lengua Wichi cómo recibirías cordialmente al paciente en la guardia:",
+        "pista": "[Inathajh]",
+        "respuesta_correcta": "[Inathajh, ep ahote]"
+      }
+    },
+    {
+      "id": "guardia-02",
+      "wichi": "[At'ep ey]",
+      "castellano": "¿Cómo te llamas?",
+      "categoria": "Admisión e identificación",
+      "nota_cultural": "Confirmar el nombre completo del paciente y verificar si prefiere hablar directamente o mediante un familiar acompañante.",
+      "actividad": {
+        "tipo": "traduccion",
+        "consigna": "Escribe en Lengua Wichi la pregunta para registrar el nombre del paciente:",
+        "pista": "[At'ep ...]",
+        "respuesta_correcta": "[At'ep ey]"
+      }
+    },
+    {
+      "id": "guardia-03",
+      "wichi": "[At'ep lalot / E-ihi toj lalot]",
+      "castellano": "¿Qué te duele? / ¿Dónde te duele?",
+      "categoria": "Valoración del dolor",
+      "nota_cultural": "Acompañar la pregunta verbal señalando suavemente la zona corporal para facilitar la localización precisa del síntoma.",
+      "actividad": {
+        "tipo": "traduccion",
+        "consigna": "Escribe en Lengua Wichi cómo preguntar por la ubicación del dolor:",
+        "pista": "[E-ihi toj ]",
+        "respuesta_correcta": "[At'ep lalot / E-ihi toj lalot]"
+      }
+    },
+    {
+      "id": "guardia-04",
+      "wichi": "[tek hat'ojh-y'u]",
+      "castellano": "¿Tienes fiebre (cuerpo caliente)?",
+      "categoria": "Signos vitales y síntomas",
+      "nota_cultural": "Indagar si el aumento de temperatura comenzó durante el día o la noche y si tomó algún remedio casero o medicamento previo.",
+      "actividad": {
+        "tipo": "traduccion",
+        "consigna": "Escribe en Lengua Wichi la pregunta para consultar si el paciente presenta fiebre:",
+        "pista": "[tek hat'ojh-y'u]",
+        "respuesta_correcta": "[tek hat'ojh-y'u]"
+      }
+    },
+    {
+      "id": "guardia-05",
+      "wichi": "[tek pajhche toj ahats'ajh]",
+      "castellano": "¿Desde cuándo te sientes así?",
+      "categoria": "Anamnesis y evolución",
+      "nota_cultural": "Establecer el tiempo de evolución permite diferenciar un cuadro agudo reciente de una afección prolongada.",
+      "actividad": {
+        "tipo": "traduccion",
+        "consigna": "Escribe en Lengua Wichi la pregunta sobre el inicio de los síntomas:",
+        "pista": "[tek pajhche toj ]",
+        "respuesta_correcta": "[tek pajhche toj ahats'ajh]"
+      }
+    },
+    {
+      "id": "guardia-06",
+      "wichi": "[yoyej akacha thatche inot]",
+      "castellano": "Toma este medicamento con agua",
+      "categoria": "Indicaciones y cuidados",
+      "nota_cultural": "Asegurar que las pautas de administración (horarios y dosis) queden claras tanto para el paciente como para quien lo acompaña.",
+      "actividad": {
+        "tipo": "traduccion",
+        "consigna": "Escribe en Lengua Wichi la indicación para administrar medicación oral:",
+        "pista": "[yoyej  thatche inot]",
+        "respuesta_correcta": "[yoyej akacha thatche inot]"
+      }
+    }
+  ]
+}
