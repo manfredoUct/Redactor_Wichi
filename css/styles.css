@@ -225,3 +225,158 @@ textarea:focus { border-color: var(--primario); }
   font-size: 0.9rem;
   padding: 20px 0;
 }
+/* Estilos de la grilla y tarjetas de Fichas Bilingües */
+.resumen-modulo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding: 0 4px;
+}
+
+.modulo-titulo {
+  font-weight: 700;
+  color: var(--primario);
+  font-size: 0.95rem;
+}
+
+.modulo-contador {
+  font-size: 0.8rem;
+  background: #e6f0ec;
+  color: var(--primario);
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.grid-fichas {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ficha-card {
+  background: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 14px;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.ficha-card.correcta {
+  border-color: #16a34a;
+  background-color: #f0fdf4;
+}
+
+.ficha-card.incorrecta {
+  border-color: #dc2626;
+  background-color: #fef2f2;
+}
+
+.ficha-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.78rem;
+}
+
+.ficha-numero {
+  font-weight: 700;
+  color: var(--secundario);
+  text-transform: uppercase;
+}
+
+.ficha-categoria {
+  background: #f3f4f6;
+  color: #4b5563;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.ficha-referencia {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--texto);
+  margin-bottom: 4px;
+}
+
+.ficha-consigna {
+  margin: 0 0 8px 0;
+  font-size: 0.92rem;
+  color: #374151;
+}
+
+.ficha-pista {
+  display: inline-block;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.ficha-input-grupo {
+  display: flex;
+  gap: 8px;
+}
+
+.ficha-input {
+  flex: 1;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+}
+
+.ficha-input:focus {
+  border-color: var(--primario);
+}
+
+.btn-comprobar {
+  background: var(--primario);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0 16px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn-comprobar:hover {
+  opacity: 0.9;
+}
+
+.ficha-resultado {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.ficha-resultado.exito { color: #15803d; }
+.ficha-resultado.error { color: #b91c1c; }
+.ficha-resultado.aviso { color: #b45309; }
+
+.nota-cultural {
+  margin: 6px 0 0 0;
+  padding: 8px 10px;
+  background: rgba(255, 255, 255, 0.8);
+  border-left: 3px solid var(--primario);
+  border-radius: 4px;
+  color: #1f2937;
+  font-size: 0.85rem;
+}
+
+.aviso-error-ficha {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.88rem;
+}

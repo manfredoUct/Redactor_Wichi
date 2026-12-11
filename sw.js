@@ -2,7 +2,7 @@
 
 // Lista exacta de archivos que se guardarán para funcionar sin internet
 
-const CACHE_NAME = 'redactor-wichi-v4';
+const CACHE_NAME = 'redactor-wichi-v5';
 
 const ARCHIVOS_CACHE = [
   './',
@@ -13,7 +13,8 @@ const ARCHIVOS_CACHE = [
   './js/fichas.js',
   './data/catalogo.json',
   './data/fauna-chaco.json',
-  './data/guardia-salud.json'
+  './data/guardia-salud.json',
+  './data/fichas.json'
 ];
 
 // 1. Instalación: guarda los archivos en el caché del dispositivo
