@@ -120,3 +120,52 @@ if ('serviceWorker' in navigator) {
       .catch((error) => console.error('Error al registrar Service Worker:', error));
   });
 }
+// --- AGREGAR EN js/app.js ---
+
+// 1. Rastrear cuál campo de texto (textarea o input) tocó el usuario por última vez
+let campoActivo = editor;
+
+document.addEventListener('focusin', (e) => {
+  if (e.target.tagName === 'TEXTAREA' || (e.target.tagName === 'INPUT' && e.target.type === 'text')) {
+    campoActivo = e.target;
+  }
+});
+
+// 2. Actualizar insertarCaracter para que escriba en campoActivo
+function insertarCaracter(caracter) {
+  const destino = campoActivo || editor;
+  const inicio = destino.selectionStart ?? destino.value.length;
+  const fin = destino.selectionEnd ?? destino.value.length;
+  const textoActual = destino.value;
+
+  destino.value = textoActual.substring(0, inicio) + caracter + textoActual.substring(fin);
+  destino.focus();
+  destino.selectionStart = destino.selectionEnd = inicio + caracter.length;
+}
+
+// 3. Controlador de pestañas
+const botonesTab = document.querySelectorAll('.tab-btn');
+const panelesTab = document.querySelectorAll('.tab-panel');
+
+botonesTab.forEach(boton => {
+  boton.addEventListener('click', () => {
+    const objetivoId = boton.getAttribute('data-tab');
+
+    // Desactivar todas las pestañas y paneles
+    botonesTab.forEach(b => {
+      b.classList.remove('activa');
+      b.setAttribute('aria-selected', 'false');
+    });
+    panelesTab.forEach(p => p.classList.remove('activo'));
+
+    // Activar la pestaña seleccionada
+    boton.classList.add('activa');
+    boton.setAttribute('aria-selected', 'true');
+    document.getElementById(objetivoId).classList.add('activo');
+
+    // Si vuelve al redactor, enfocar el editor principal
+    if (objetivoId === 'vista-redactor') {
+      campoActivo = editor;
+    }
+  });
+});

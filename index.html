@@ -1,17 +1,15 @@
+
+<!--Este el actual linea de actualizacion-->
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Redactor Wichi - EBI Chaco</title>
-  
-  <!-- Configuración PWA -->
   <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#2e5a44">
-  <link rel="apple-touch-icon" href="assets/icons/W.png">
-  <!-- Enlace a la hoja de estilos -->
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
   <link rel="stylesheet" href="css/styles.css">
-  
 </head>
 <body>
 
@@ -21,7 +19,7 @@
       <span class="badge">Chaco - Formosa</span>
     </header>
 
-    <!-- Teclado de dígrafos y caracteres -->
+    <!-- Teclado compartido: sirve para redactar y para completar las fichas -->
     <section class="teclado-grid" aria-label="Caracteres especiales Wichi">
       <button type="button" class="tecla" data-char="a">a</button>
       <button type="button" class="tecla" data-char="ch">ch</button>
@@ -44,30 +42,61 @@
       <button type="button" class="tecla" data-char="i">i</button>
       <button type="button" class="tecla" data-char="ñ">ñ</button>
       <button type="button" class="tecla" data-char="Ts">Ts</button>
-      
-      
     </section>
 
-    <!-- Área de redacción -->
-    <textarea id="editor" placeholder="Escribe aquí en Lengua Wichi (ej. Hay'ojh, Sinojh, Tolhomtes...)"></textarea>
+    <!-- Barra de navegación por pestañas -->
+    <nav class="tabs-nav" role="tablist" aria-label="Modos de trabajo">
+      <button type="button" class="tab-btn activa" role="tab" aria-selected="true" data-tab="vista-redactor">
+        ✍️ Redactor Libre
+      </button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="vista-fichas">
+        🗂️ Fichas y Actividades
+      </button>
+    </nav>
 
-    <!-- Botones de acción -->
-    <div class="acciones">
-      <button type="button" id="btnCopiar" class="btn btn-copiar">📋 Copiar Texto</button>
-      <button type="button" id="btnGuardar" class="btn btn-guardar">💾 Guardar en Banco</button>
-      <button type="button" id="btnLimpiar" class="btn btn-limpiar">🗑️ Limpiar</button>
-    </div>
+    <!-- PESTAÑA 1: REDACTOR LIBRE Y BANCO OFFLINE -->
+    <section id="vista-redactor" class="tab-panel activo" role="tabpanel">
+      <textarea id="editor" placeholder="Escribe aquí en Lengua Wichi (ej. Hay'ojh, Sinojh, Tolhomtes...)"></textarea>
 
-    <div class="estado" id="mensajeEstado" role="status"></div>
+      <div class="acciones">
+        <button type="button" id="btnCopiar" class="btn btn-copiar">📋 Copiar Texto</button>
+        <button type="button" id="btnGuardar" class="btn btn-guardar">💾 Guardar en Banco</button>
+        <button type="button" id="btnLimpiar" class="btn btn-limpiar">🗑️ Limpiar</button>
+      </div>
 
-    <!-- Banco de frases offline -->
-    <section class="historial">
-      <h2>📌 Mis Frases y Vocabulario Guardado (Offline)</h2>
-      <div id="listaGuardados"></div>
+      <div class="estado" id="mensajeEstado" role="status"></div>
+
+      <section class="historial">
+        <div class="historial-header">
+          <h2>📌 Banco de Frases (Offline)</h2>
+          <div class="backup-btns">
+            <button type="button" id="btnExportar" class="btn-mini btn-exportar">⬇️ Exportar JSON</button>
+            <button type="button" id="btnImportar" class="btn-mini btn-importar">⬆️ Importar JSON</button>
+            <input type="file" id="inputArchivoJson" accept=".json,application/json" hidden>
+          </div>
+        </div>
+        <div id="listaGuardados"></div>
+      </section>
+    </section>
+
+    <!-- PESTAÑA 2: FICHAS Y ACTIVIDADES BILINGÜES -->
+    <section id="vista-fichas" class="tab-panel" role="tabpanel">
+      <div class="selector-paquete">
+        <label for="selectPaquete"><strong>Selecciona un módulo de estudio:</strong></label>
+        <select id="selectPaquete" class="select-ebi">
+          <option value="data/fauna-chaco.json">Fauna del Monte Chaqueño (Primer Ciclo)</option>
+          <option value="data/guardia-salud.json">Entrevista en la Guardia (Enfermería EBI)</option>
+        </select>
+      </div>
+
+      <!-- Contenedor donde js/fichas.js dibujará las tarjetas -->
+      <div id="contenedorFichas" class="grid-fichas">
+        <p class="texto-guia">Selecciona un módulo arriba para comenzar las actividades.</p>
+      </div>
     </section>
   </main>
 
-  <!-- Enlace a la lógica JavaScript -->
   <script src="js/app.js"></script>
+  <script src="js/fichas.js"></script>
 </body>
 </html>
